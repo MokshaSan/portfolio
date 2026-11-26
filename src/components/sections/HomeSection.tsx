@@ -50,7 +50,7 @@ export default function HomeSection({ scrollTo }: HomeSectionProps) {
                 </button>
                 <a
                   className="btn"
-                   href="/moksha-resume.docx"
+                   href="/public/Moksha_Sandavirage.pdf"
                   download
                 >
                   download CV
